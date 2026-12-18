@@ -1,0 +1,27 @@
+# Glossary
+
+- **LLM**: Large language model. A program trained on lots of text that generates text one piece at a time.
+- **Token**: A small piece of text (part of a word) that models read and write. Cost and limits are counted in tokens.
+- **Context window**: The most text, counted in tokens, a model can handle in one request.
+- **Prompt**: The text you send to a model, including instructions, documents, and the question.
+- **System prompt**: Instructions that set the model's role, tone, and rules.
+- **Temperature**: A setting that controls how random the output is. Low means steady, high means varied.
+- **Hallucination**: A confident answer that is false or not supported by the sources.
+- **RAG**: Retrieval-augmented generation. Find relevant documents first, then let the model answer using them.
+- **Chunk**: A small piece of a document that is stored and searched on its own.
+- **Embedding**: A list of numbers that represents the meaning of a text, used for semantic search.
+- **Vector database**: A database built to store embeddings and find the closest ones quickly.
+- **Cosine similarity**: A score for how close two embeddings are in direction. Higher means more similar.
+- **TF-IDF**: A keyword scoring method that rewards words that are frequent in a chunk but rare overall.
+- **Hybrid search**: Combining keyword search and semantic search to get better results.
+- **Reranking**: A second step that re-orders the retrieved chunks by how well they answer the question.
+- **Agent**: A system where a model chooses actions and uses tools to reach a goal.
+- **Function calling**: A way for a model to request that your code runs a specific function.
+- **Guardrail**: A rule or check that limits what an AI system can say or do.
+- **Latency**: The delay between a request and the response. In voice systems, long delays feel unnatural.
+- **STT**: Speech-to-text. Turns spoken audio into written text.
+- **TTS**: Text-to-speech. Turns written text into spoken audio.
+- **Barge-in**: When a caller interrupts the agent while it is speaking.
+- **Webhook**: A web address that a service calls to tell your system that something happened.
+- **Hit rate**: The share of test questions where the right chunk appears in the top results.
+- **MRR**: Mean reciprocal rank. A score that rewards finding the right chunk near the top.
